@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maharani Arif Rachman - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; background: #f4f6f8; color: #333; }
+    header { background: linear-gradient(90deg, #003366, #005580); color: white; padding: 2rem; text-align: center; }
+    section { padding: 2rem; max-width: 900px; margin: auto; }
+    h1, h2 { margin-bottom: 1rem; }
+    .section-title { color: #005580; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+    .project, .job { margin-bottom: 1.5rem; }
+    footer { text-align: center; padding: 1.5rem; font-size: 0.9rem; background: #eee; }
+    a { color: #005580; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maharani Arif Rachman</h1>
+    <p>Team Lead of RAN & Transmission | 5G | LTE | IoT | Jakarta, Indonesia</p>
+    <p><a href="mailto:arifrach.5585@gmail.com">arifrach.5585@gmail.com</a> | +62 811 1660 260 | <a href="https://www.linkedin.com/in/maharani-arif-rachman-16824a32" target="_blank">LinkedIn</a></p>
+  </header>
+
+  <section>
+    <h2 class="section-title">About Me</h2>
+    <p>Seasoned RAN & Transmission Team Lead at Ericsson with over 15 years of experience in telecommunications. Proven expertise in project delivery, network integration, and cross-functional leadership. Recognized for improving operational efficiency, ensuring quality delivery, and launching advanced mobile technologies including 5G and MOCN.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Projects</h2>
+    <div class="project">
+      <h3>PS Consolidation Project – IOH and XL</h3>
+      <p>Delivered Single Packet Core Network integration for 10,973 nodes in just 2 months.</p>
+      <p><strong>Technologies:</strong> Ericsson RAN, Core Network Systems, Project Management</p>
+    </div>
+    <div class="project">
+      <h3>Dual Operator MOCN Implementation – Indosat & Hutchison 3</h3>
+      <p>Completed Multi-Operator Core Network integration for 8,964 nodes in 9 months.</p>
+      <p><strong>Technologies:</strong> RAN, Transmission, FTR, Integration Tools</p>
+    </div>
+    <div class="project">
+      <h3>5G Network First Launch – Indosat Ooredoo</h3>
+      <p>Supported the first 5G network launch through advanced integration and back-end support.</p>
+      <p><strong>Technologies:</strong> 5G RAN, Troubleshooting, Customer Support</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Skills</h2>
+    <ul>
+      <li>5G & LTE Expertise</li>
+      <li>IoT, Telecom Architecture & Systems Design</li>
+      <li>Project Leadership, FTR, Stakeholder Management</li>
+      <li>Data Visualization: PowerBi, Grafana</li>
+      <li>Programming: Shell, Perl, Python, SQL</li>
+      <li>Tools: Atoll, TEMS, MapInfo</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Education</h2>
+    <p><strong>Telkom Institute of Technology</strong> – Bachelor of Telecommunication (2003–2007), GPA 3.35</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Certificates</h2>
+    <ul>
+      <li>5G RAN Services, ITIL 4, PMP Prep Course</li>
+      <li>Radio Network Design, Azure, Python, Data Science Camp</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Maharani Arif Rachman. All rights reserved.</p>
+  </footer>
+</body>
+</html>
